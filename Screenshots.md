@@ -16,6 +16,9 @@ Welcome to the gru-docs wiki!
 
 ![image](https://github.com/user-attachments/assets/018e6d5d-7c59-42e9-a7aa-c75e7088b879)
 
+![image](https://github.com/user-attachments/assets/515fcac8-42a2-4e0c-9ea4-b437f9f9b6b8)
+
+
 
 
 
