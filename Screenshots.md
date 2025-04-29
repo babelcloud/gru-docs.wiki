@@ -8,5 +8,8 @@ Welcome to the gru-docs wiki!
 
 ![image](https://github.com/user-attachments/assets/823b7586-3a8d-4631-aef4-29adcfaa21e0)
 
+![image](https://github.com/user-attachments/assets/af6fe975-6a81-4616-b656-47d3210e8932)
+
+
 
 
